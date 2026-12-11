@@ -23,10 +23,10 @@
  },
  "2026-11": {
   "rotulo": "Novembro 2026",
-  "fat": 557611,
-  "vendas": 1217,
+  "fat": 556009,
+  "vendas": 1216,
   "investido": 136777,
-  "roas": 3.39,
+  "roas": 3.38,
   "regua": "vendas novas ÷ tráfego do mês, com a Black",
   "meta": 1000000,
   "situacao": "fechado",
