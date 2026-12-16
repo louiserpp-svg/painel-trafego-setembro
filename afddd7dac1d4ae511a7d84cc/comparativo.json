@@ -31,5 +31,16 @@
   "meta": 1000000,
   "situacao": "fechado",
   "ate": "30/11"
+ },
+ "2026-12": {
+  "rotulo": "Dezembro 2026",
+  "fat": 159946,
+  "vendas": 480,
+  "investido": 19930,
+  "roas": 5.73,
+  "regua": "vendas novas ÷ tráfego; disparo pelo custo cobrado",
+  "meta": 0,
+  "situacao": "em curso",
+  "ate": "15/12"
  }
 }
