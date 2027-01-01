@@ -34,13 +34,13 @@
  },
  "2026-12": {
   "rotulo": "Dezembro 2026",
-  "fat": 467657,
-  "vendas": 1193,
-  "investido": 52918,
-  "roas": 6.98,
+  "fat": 468555,
+  "vendas": 1194,
+  "investido": 52930,
+  "roas": 7.0,
   "regua": "vendas novas ÷ tráfego; disparo pelo custo cobrado",
   "meta": 0,
-  "situacao": "em curso",
+  "situacao": "prévia",
   "ate": "31/12"
  }
 }
